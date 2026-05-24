@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* ── Theme Tokens ─────────────────────────────────── */
+:root {
+  --background: hsl(210 40% 98%);
+  --foreground: hsl(222 47% 11%);
+
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(222 47% 11%);
+
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(222 47% 11%);
+
+  --primary: hsl(221 83% 53%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  --secondary: hsl(210 40% 96%);
+  --secondary-foreground: hsl(222 47% 11%);
+
+  --muted: hsl(210 40% 96%);
+  --muted-foreground: hsl(215 20% 50%);
+
+  --accent: hsl(221 83% 53%);
+  --accent-foreground: hsl(0 0% 100%);
+
+  --destructive: hsl(0 72% 51%);
+  --destructive-foreground: hsl(0 0% 100%);
+
+  --border: hsl(214 32% 91%);
+  --input: hsl(214 32% 91%);
+  --ring: hsl(221 83% 53%);
+
+  --radius: 0.75rem;
+}
+
+/* ── Base Styles ──────────────────────────────────── */
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* ── Custom scrollbar ─────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(214 32% 85%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(221 83% 53%);
+}
+
+/* ── Message fade-in animation ────────────────────── */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.msg-appear {
+  animation: fadeSlideUp 0.25s ease both;
+}
+
+/* ── Loading dot pulse ────────────────────────────── */
+@keyframes dotPulse {
+  0%,
+  80%,
+  100% {
+    transform: scale(0.6);
+    opacity: 0.3;
+  }
+
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.dot-1 {
+  animation: dotPulse 1.2s infinite 0s;
+}
+
+.dot-2 {
+  animation: dotPulse 1.2s infinite 0.2s;
+}
+
+.dot-3 {
+  animation: dotPulse 1.2s infinite 0.4s;
+}
+
+/* ── Markdown / Prose Styling ─────────────────────── */
+.prose-chat p {
+  margin-bottom: 0.5rem;
+  line-height: 1.7;
+}
+
+.prose-chat ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-chat ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-chat li {
+  margin-bottom: 0.2rem;
+}
+
+.prose-chat strong {
+  color: hsl(222 47% 11%);
+  font-weight: 600;
+}
+
+.prose-chat code {
+  background: hsl(210 40% 94%);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: hsl(221 83% 45%);
+}
+
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: hsl(222 47% 11%);
+}
