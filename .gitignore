@@ -17,6 +17,7 @@ backend/venv/
 # dotenv files
 .env
 .env.*
+!.env.example
 
 # Byte-compiled / cache
 .pytest_cache/
