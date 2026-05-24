@@ -1,0 +1,64 @@
+================================================================================
+                         TECHSUPPLY CO.
+                    123 Commerce Street, Suite 400
+                      Austin, Texas 78701, USA
+                   Phone: +1 (512) 884-2200
+                   Email: billing@techsupply.co
+================================================================================
+
+INVOICE
+
+Invoice Number  : INV-2025-00847
+Invoice Date    : January 10, 2025
+Due Date        : January 25, 2025
+
+--------------------------------------------------------------------------------
+BILL TO:
+--------------------------------------------------------------------------------
+Nexora Solutions Pvt. Ltd.
+88 Innovation Drive, Floor 3
+San Francisco, California 94105
+Attn: Accounts Payable Dept.
+Email: ap@nexorasolutions.com
+
+--------------------------------------------------------------------------------
+ITEM DESCRIPTION                        QTY     UNIT PRICE      AMOUNT
+--------------------------------------------------------------------------------
+Dell XPS 15 Laptop (16GB RAM, 512GB)     3       $1,299.00      $3,897.00
+Logitech MX Keys Wireless Keyboard       3          $99.00        $297.00
+27-inch 4K USB-C Monitor                 2         $549.00      $1,098.00
+Extended Warranty Plan (2 Year)          3          $129.00        $387.00
+Shipping & Handling                      1          $75.00         $75.00
+--------------------------------------------------------------------------------
+
+                                         Subtotal :             $5,754.00
+                                         Tax (8%) :               $460.32
+                               ----------------------------------------
+                                    TOTAL AMOUNT :             $6,214.32
+                               ----------------------------------------
+
+--------------------------------------------------------------------------------
+PAYMENT DETAILS:
+--------------------------------------------------------------------------------
+Bank           : Chase Business Banking
+Account Name   : TechSupply Co.
+Account Number : 4872-0093-1156
+Routing Number : 021000021
+Payment Terms  : Net 15
+
+Please include the invoice number INV-2025-00847 in your payment reference.
+Late payments are subject to a 1.5% monthly finance charge.
+
+Thank you for your business!
+
+--------------------------------------------------------------------------------
+NOTES:
+--------------------------------------------------------------------------------
+All items carry a 30-day return policy. Warranty claims must be submitted
+via our support portal at support.techsupply.co. For billing inquiries,
+contact billing@techsupply.co or call +1 (512) 884-2200 ext. 3.
+
+================================================================================
+                  TechSupply Co. | Registered in Texas, USA
+             Tax ID: 74-3920115 | www.techsupply.co
+================================================================================

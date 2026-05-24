@@ -1,0 +1,71 @@
+AI Engineer — Technical Assessment
+Objective
+ThisassessmentevaluatesyourabilitytodesignandimplementlocalAIworkflowsthatinvolve
+documentunderstanding,classification,dataextraction,andretrievalusingopen-sourcetoolsonly.
+Important:NohostedorpaidAIservices(e.g.,OpenAI,Claude,Gemini)areallowed.
+AsimpleCLIorAPIinterfaceissufficient,UIisoptional.
+TaskDescription
+YouarerequiredtobuildalocalAIsystemthatcan:
+1. Ingest&ProcessDocuments
+a. ReadallPDFortextfilesfromaprovidedfolder(10–15documents).
+b. Extractandcleantheirtextcontent.
+2. ClassifyEachDocument
+Classifyeveryfileintooneofthefollowingcategories:
+a. Invoice
+b. Resume
+c. UtilityBill
+d. Other
+e. Unclassifiable
+3. ExtractStructuredData
+DocumentType FieldstoExtract
+Invoice invoice_number,date,company,total_amount
+Resume name,email,phone,experience_years
+UtilityBill account_number,date,usage_kwh,amount_due
+Other/Unclassifiable Noextractionrequired4. ImplementaSimpleRetrievalSystem
+Buildalocalsemanticsearchcomponentusingopen-sourceembeddings(for example,
+SentenceTransformersorHuggingFaceTransformers).
+Itshouldallowtheusertosearchdocumentsbymeaning,e.g.:
+“FindalldocumentsmentioningpaymentsdueinJanuary.”
+5. (OptionalBonus)
+Demonstratehowthisretrievalcouldextendintoalocalquestion-answeringworkflowusing
+anopen-sourceLLM(e.g.,Mistral,LLaMA,Falcon).
+Thispartisoptionalandnotrequiredforapassingscore.
+Deliverables
+1. SolutionCode:well-structuredanddocumented.
+2. Output.json: containingclassificationsandextractedfields.
+Example:
+{
+"invoice_1.pdf": {
+"class": "Invoice",
+"invoice_number": "INV-1234",
+"date": "2025-01-01",
+"company": "ACMELtd.",
+"total_amount": 350.5
+},
+"resume_1.pdf": {
+"class": "Resume",
+"name": "John Doe","email": "john@example.com",
+"phone": "123-456-7890",
+"experience_years": 5
+}
+}
+3.README.mdexplaining:
+a. Howtoinstalldependencies
+b. Howtoruntheprogramlocally
+c. Whatlibrariesandmethodswereused
+TechnicalRules
+● Allowed—Open-sourcelibraries(PyTorch,Transformers,SentenceTransformers,FAISS,
+scikit-learn,pdfminer,PyPDF,etc.)
+● NotAllowed—PaidorhostedAIAPIs(OpenAI,Claude,Gemini,etc.)
+● UIoptional(CLIorAPIoutputisfine).
+● Allprocessingmustrunlocally.
+Dataset
+YouwillbeprovidedwithasampledatasetofPDFdocuments(Invoices,Resumes,UtilityBills,and
+Others).
+Usethesefilesasinputforyoursolution.
+SubmissionInstructions
+1. ZipyoursolutionoruploadittoGitHub.
+2. Include:
+a. Codefolder
+b. output.jsonc. README.md
+3. Ensureitrunsofflinewithoutinternetaccess.

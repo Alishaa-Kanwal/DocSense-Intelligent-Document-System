@@ -1,0 +1,69 @@
+================================================================================
+                     CRESCENT DIGITAL AGENCY LLC
+                  740 Maple Avenue, Brooklyn, NY 11201
+               Tel: (718) 552-9900 | Fax: (718) 552-9901
+                    accounts@crescentdigital.agency
+================================================================================
+
+                              INVOICE
+
+  Invoice No.  : INV-CDA-3312
+  Date Issued  : March 5, 2025
+  Payment Due  : March 20, 2025
+  Project Ref  : PROJ-NVX-2025-Q1
+
+--------------------------------------------------------------------------------
+CLIENT DETAILS:
+--------------------------------------------------------------------------------
+  Company      : Novex Retail Group
+  Address      : 212 Harbor Blvd, Suite 9, Miami, FL 33101
+  Contact      : Ms. Sandra Ortega, Marketing Director
+  Email        : s.ortega@novexretail.com
+
+--------------------------------------------------------------------------------
+SERVICES RENDERED — Q1 2025 DIGITAL MARKETING CAMPAIGN
+--------------------------------------------------------------------------------
+
+  Service                                   Hours     Rate        Amount
+  ─────────────────────────────────────────────────────────────────────
+  Brand Strategy & Consultation              12 hrs  $185/hr    $2,220.00
+  UI/UX Design — Landing Page Redesign       20 hrs  $150/hr    $3,000.00
+  SEO Audit & Keyword Research                8 hrs  $120/hr      $960.00
+  Social Media Content Creation (30 posts)    -       Flat       $1,500.00
+  Google Ads Campaign Management (Mar)        -       Flat         $800.00
+  Monthly Analytics Report                   3 hrs  $120/hr      $360.00
+  ─────────────────────────────────────────────────────────────────────
+                                              Subtotal :         $8,840.00
+                                              Discount (5%) :     -$442.00
+                                              Subtotal After Discount: $8,398.00
+                                              Sales Tax (7%) :     $587.86
+                                          ─────────────────────────────
+                                              TOTAL AMOUNT DUE : $8,985.86
+                                          ─────────────────────────────
+
+--------------------------------------------------------------------------------
+PAYMENT INSTRUCTIONS:
+--------------------------------------------------------------------------------
+  Accepted Methods  : Bank Transfer, PayPal, Check
+  Bank Name         : Bank of America
+  Account Name      : Crescent Digital Agency LLC
+  Account Number    : 3301-8847-2290
+  Routing           : 026009593
+  PayPal            : payments@crescentdigital.agency
+
+  Please reference Invoice No. INV-CDA-3312 with all payments.
+
+--------------------------------------------------------------------------------
+TERMS & CONDITIONS:
+--------------------------------------------------------------------------------
+  Payment is due within 15 days of invoice date. A late fee of 2% per month
+  will be applied to overdue balances. All creative assets remain property of
+  Crescent Digital Agency until payment is received in full.
+
+  For questions, contact our billing team at accounts@crescentdigital.agency
+  or call (718) 552-9900 between 9 AM – 6 PM EST, Monday to Friday.
+
+================================================================================
+      Crescent Digital Agency LLC | EIN: 83-1047732
+      Member of the American Marketing Association
+================================================================================

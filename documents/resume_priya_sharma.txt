@@ -1,0 +1,87 @@
+================================================================================
+                        PRIYA SHARMA
+================================================================================
+  Email   : priya.sharma.analyst@outlook.com
+  Phone   : +1 (312) 774-5503
+  LinkedIn: linkedin.com/in/priyasharma-data
+  Location: Chicago, IL
+================================================================================
+
+OBJECTIVE
+--------------------------------------------------------------------------------
+Detail-oriented Data Analyst with 4 years of experience transforming complex
+datasets into actionable business insights. Skilled in SQL, Python, Tableau,
+and Power BI. Adept at communicating findings to both technical teams and
+non-technical stakeholders. Seeking a senior analyst role where I can drive
+data-informed decision-making at scale.
+
+WORK EXPERIENCE
+--------------------------------------------------------------------------------
+
+Data Analyst II
+Meridian Financial Group | Chicago, IL
+March 2022 – Present
+
+  - Developed and maintained 25+ Tableau dashboards tracking KPIs for
+    executive leadership across sales, operations, and risk teams.
+  - Wrote complex SQL queries (PostgreSQL) to extract and transform data
+    from a 500GB+ transactional warehouse.
+  - Automated monthly reporting pipelines using Python (pandas, openpyxl),
+    saving 12 analyst-hours per month.
+  - Partnered with the data engineering team to define schema standards
+    for new data sources onboarded from 3 acquisitions.
+  - Performed A/B test analysis on marketing campaigns; findings directly
+    influenced a $2M budget reallocation.
+
+Data Analyst I
+RetailEdge Corp. | Chicago, IL
+July 2020 – February 2022
+
+  - Analyzed customer purchase patterns from 8M+ transaction records using
+    Python (pandas, scikit-learn) for segmentation.
+  - Built Power BI reports for inventory management, reducing overstock
+    by 18% through demand forecasting models.
+  - Maintained ETL pipelines in Apache Airflow; ensured data accuracy
+    with automated validation checks.
+  - Created an internal Python package for standardized data cleaning
+    routines, adopted team-wide.
+
+Business Intelligence Intern
+Stackr Analytics | Remote
+January 2020 – June 2020
+
+  - Assisted senior analysts in building client-facing Excel and Google
+    Sheets dashboards.
+  - Wrote SQL queries for ad hoc data pulls and weekly business reviews.
+
+EDUCATION
+--------------------------------------------------------------------------------
+Master of Science in Business Analytics
+DePaul University, Chicago | Graduated: December 2019
+
+Bachelor of Commerce (Statistics)
+University of Delhi, India | Graduated: May 2017
+
+TECHNICAL SKILLS
+--------------------------------------------------------------------------------
+  Analytics Tools : Tableau, Power BI, Looker, Google Data Studio
+  Languages       : Python (pandas, NumPy, scikit-learn), SQL, R (basic)
+  Databases       : PostgreSQL, MySQL, Snowflake, Google BigQuery
+  Other           : Apache Airflow, Excel (Advanced), Jupyter Notebook, Git
+
+CERTIFICATIONS
+--------------------------------------------------------------------------------
+  - Tableau Desktop Specialist (2022)
+  - Microsoft Power BI Data Analyst Associate (2023)
+  - Google Data Analytics Professional Certificate (2021)
+
+ACHIEVEMENTS
+--------------------------------------------------------------------------------
+  - "Analyst of the Quarter" award, Meridian Financial Group (Q3 2023)
+  - Speaker at Chicago Data & Analytics Meetup — "Practical A/B Testing
+    for Business Analysts" (October 2023)
+
+REFERENCES
+--------------------------------------------------------------------------------
+Available upon request.
+================================================================================

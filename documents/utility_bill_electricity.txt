@@ -1,0 +1,97 @@
+================================================================================
+                     SUNRIDGE ELECTRIC UTILITY
+                   Customer Service: 1-800-774-5500
+                   Website: www.sunridgeelectric.com
+                   Email: support@sunridgeelectric.com
+================================================================================
+
+                         ELECTRICITY BILL
+                      BILLING PERIOD: January 2025
+
+--------------------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------------------
+  Account Number      : SRE-2024-009341
+  Customer Name       : James & Laura Whitfield
+  Service Address     : 47 Pinecrest Road, Denver, CO 80203
+  Billing Address     : 47 Pinecrest Road, Denver, CO 80203
+  Meter Number        : MTR-884-20291
+  Rate Plan           : Residential Standard (RS-2)
+
+--------------------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------------------
+  Billing Period      : December 28, 2024 – January 27, 2025
+  Days in Period      : 30 days
+  Bill Date           : January 28, 2025
+  Payment Due Date    : February 15, 2025
+
+--------------------------------------------------------------------------------
+METER READINGS
+--------------------------------------------------------------------------------
+  Previous Reading (Dec 28, 2024)  :   47,812 kWh
+  Current Reading  (Jan 27, 2025)  :   48,235 kWh
+  Total Units Consumed             :      423 kWh
+
+--------------------------------------------------------------------------------
+CHARGES BREAKDOWN
+--------------------------------------------------------------------------------
+  Energy Charge
+    First 400 kWh  @ $0.112 / kWh          :      $44.80
+    Remaining 23 kWh @ $0.138 / kWh        :       $3.17
+
+  Fixed Monthly Service Charge              :      $12.50
+  Transmission & Distribution Charge        :      $18.90
+  Renewable Energy Surcharge (2.1%)         :       $1.41
+  State Energy Tax                          :       $4.22
+  City Municipal Surcharge                  :       $2.80
+
+  ─────────────────────────────────────────────────────
+                                  Amount Due :      $87.80
+  ─────────────────────────────────────────────────────
+
+--------------------------------------------------------------------------------
+PREVIOUS BALANCE & PAYMENTS
+--------------------------------------------------------------------------------
+  Previous Balance (Dec Bill)       :      $79.45
+  Payment Received (Jan 10, 2025)   :     -$79.45
+  Remaining Balance                 :       $0.00
+
+  TOTAL AMOUNT DUE BY FEB 15, 2025  :      $87.80
+
+  A late fee of $5.00 will apply if payment is not received by the due date.
+
+--------------------------------------------------------------------------------
+USAGE COMPARISON
+--------------------------------------------------------------------------------
+  This Month (Jan 2025)    :   423 kWh
+  Last Month (Dec 2024)    :   398 kWh
+  Same Month Last Year     :   441 kWh
+
+  Your usage this month is 4.1% LOWER than the same period last year.
+  Average daily usage: 14.1 kWh/day
+
+--------------------------------------------------------------------------------
+PAYMENT OPTIONS
+--------------------------------------------------------------------------------
+  Online      : www.sunridgeelectric.com/pay
+  Phone       : 1-800-774-5500 (24/7 automated)
+  Mail        : Sunridge Electric Utility, PO Box 88200, Denver, CO 80288
+  Auto-Pay    : Enroll at www.sunridgeelectric.com/autopay (save $2/month)
+
+  IMPORTANT: Please include your Account Number SRE-2024-009341 with
+  all payments to ensure correct posting.
+
+--------------------------------------------------------------------------------
+ENERGY SAVING TIPS
+--------------------------------------------------------------------------------
+  - Set your thermostat to 68°F in winter to reduce heating costs.
+  - Switch to LED lighting to save up to 75% on lighting energy use.
+  - Unplug chargers and electronics when not in use.
+  - Visit www.sunridgeelectric.com/saveenergy for rebates on smart
+    thermostats, efficient appliances, and home audits.
+
+================================================================================
+         Sunridge Electric Utility | Regulated by the Colorado PUC
+         For outages call: 1-800-774-OUTAGE | Emergency: 911
+================================================================================

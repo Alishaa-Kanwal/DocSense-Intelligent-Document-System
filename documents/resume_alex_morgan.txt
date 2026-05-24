@@ -1,0 +1,91 @@
+================================================================================
+                         ALEX MORGAN
+================================================================================
+  Email   : alex.morgan@gmail.com
+  Phone   : +1 (415) 307-8821
+  LinkedIn: linkedin.com/in/alexmorgan-dev
+  GitHub  : github.com/alexmorgan-dev
+  Location: San Francisco, CA (Open to Remote)
+================================================================================
+
+PROFESSIONAL SUMMARY
+--------------------------------------------------------------------------------
+Results-driven Software Engineer with 6 years of experience designing and
+building scalable backend services, REST APIs, and cloud-native applications.
+Proficient in Python, Go, and JavaScript. Passionate about clean code, system
+design, and developer tooling. Strong collaborator with a track record of
+delivering complex projects on time in fast-paced startup and enterprise
+environments.
+
+WORK EXPERIENCE
+--------------------------------------------------------------------------------
+
+Senior Software Engineer
+Luminary Tech Inc. | San Francisco, CA
+January 2022 – Present
+
+  - Architected and maintained a microservices platform handling 2M+ daily
+    active users using Python (FastAPI) and Go.
+  - Reduced API response latency by 38% through Redis caching and query
+    optimization across PostgreSQL and MongoDB databases.
+  - Led migration of legacy monolith to AWS ECS (Docker/Fargate), cutting
+    infrastructure costs by $120K annually.
+  - Mentored 3 junior engineers; introduced code review standards and
+    automated testing pipelines (pytest, GitHub Actions).
+  - Integrated third-party payment APIs (Stripe, Plaid) for financial
+    transaction workflows.
+
+Software Engineer
+Orbis Solutions | Seattle, WA
+June 2019 – December 2021
+
+  - Developed RESTful APIs for a B2B SaaS platform using Django REST
+    Framework, serving 500+ enterprise clients.
+  - Built internal data pipeline tools using Apache Airflow and AWS Lambda
+    for ETL processing of 10TB+ monthly data.
+  - Collaborated with product and design teams in Agile sprints (2-week
+    cycles) to ship features on schedule.
+  - Implemented OAuth 2.0 / JWT-based authentication across 4 services.
+
+Junior Software Developer
+Brightpath Digital | Portland, OR
+August 2018 – May 2019
+
+  - Assisted in developing front-end features using React.js and Redux.
+  - Wrote unit and integration tests achieving 85% code coverage.
+  - Maintained CI/CD pipelines using Jenkins and Docker.
+
+EDUCATION
+--------------------------------------------------------------------------------
+Bachelor of Science in Computer Science
+University of Washington, Seattle | Graduated: May 2018
+GPA: 3.7 / 4.0
+
+TECHNICAL SKILLS
+--------------------------------------------------------------------------------
+  Languages   : Python, Go, JavaScript, TypeScript, SQL, Bash
+  Frameworks  : FastAPI, Django, Flask, React.js, Node.js
+  Databases   : PostgreSQL, MongoDB, Redis, Elasticsearch
+  Cloud / DevOps: AWS (EC2, S3, Lambda, ECS, RDS), Docker, Kubernetes,
+                  Terraform, GitHub Actions, Jenkins
+  Tools       : Git, Jira, Postman, Datadog, Sentry
+
+CERTIFICATIONS
+--------------------------------------------------------------------------------
+  - AWS Certified Solutions Architect – Associate (2023)
+  - Google Cloud Professional Data Engineer (2022)
+
+PROJECTS
+--------------------------------------------------------------------------------
+OpenRoute (Open Source)
+  A lightweight Python library for dynamic API routing with middleware
+  support. 1,200+ GitHub stars. github.com/alexmorgan-dev/openroute
+
+DataPulse Dashboard
+  Real-time analytics dashboard built with React + FastAPI + WebSockets,
+  visualizing live server metrics for up to 50 concurrent data streams.
+
+REFERENCES
+--------------------------------------------------------------------------------
+Available upon request.
+================================================================================
